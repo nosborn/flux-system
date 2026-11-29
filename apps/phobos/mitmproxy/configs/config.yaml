@@ -1,4 +1,4 @@
-web_password: password
+web_password: owls18@sheer
 sops:
   age:
     - enc: |
@@ -11,6 +11,6 @@ sops:
         -----END AGE ENCRYPTED FILE-----
       recipient: age1cfvwwcvy3qj55kswlwymnvpwuwjymrp7xnjeycxma6qtdzv979qqd3kwue
   encrypted_regex: ^(data|stringData)$
-  lastmodified: "2026-06-23T06:43:27Z"
-  mac: ENC[AES256_GCM,data:HQ8fbs+sQVTnYXL4tox0gN7wqKrt9cxZyCZwDLCNPw/2wHi8cKSISncbQgXZ/g1f/XfpOS6DefJomtHdbD0qfgJ2b5MsOJKxyTeyqhoQEra+yI7MUJabj/NX6X/syMXyCqDhB5KxiBJdzY7+ZLuYzl5VAvQhgVdwsfacgw/DDxs=,iv:hLOLN+2H7ae9go/mFZ1WqDuJ2Ga7NFeUSEVKyq1CCzw=,tag:NyC97VUXE98KXF+/63HA8w==,type:str]
-  version: 3.13.1
+  lastmodified: "2026-11-29T18:18:25Z"
+  mac: ENC[AES256_GCM,data:uZPOxELhX/c4oz1KSmvkCzMhxPRkSuckO7iYVYh6NUMdCkfIFd8KKYiBrC3QBnULQ9GZpUeJJx1ii/x5KD9C+su/+C50kYiF9GvX1tQR9dZYvdubJdi9Hq47e1PFAUWtxo+K5a7nDwPvUgDKge4md7rJJO56uaBuyuAg1GHEhTU=,iv:aXTe8r9z8XCAgvqn53lO1h06G2XcD56k3P0hariz0j0=,tag:2L5owWx9YuXuUgZgbe6fsQ==,type:str]
+  version: 3.13.3

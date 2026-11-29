@@ -25,6 +25,8 @@ spec:
       containers:
         - args:
             - --set
+            - stream_large_bodies=1m
+            - --set
             - web_host=0.0.0.0
             - --set
             - web_open_browser=false

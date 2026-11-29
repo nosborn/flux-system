@@ -9,7 +9,7 @@ resources:
   # - login
   - media-server
   # - miniflux
-  # - mitmproxy
+  - mitmproxy
   - redirector
   # - search
   # - social

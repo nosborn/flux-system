@@ -69,6 +69,12 @@ spec:
           endpoint: collector.opentelemetry.svc:4317
           insecure: true
     ports:
+      mitmproxy:
+        expose:
+          default: true
+        exposedPort: 3128
+        port: 3128
+        protocol: TCP
       traefik:
         expose:
           default: true
