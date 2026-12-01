@@ -788,8 +788,8 @@ spec:
       app.kubernetes.io/component: recyclarr
       app.kubernetes.io/instance: media-server
       app.kubernetes.io/name: recyclarr
-  # strategy:
-  #   type: Recreate
+  strategy:
+    type: Recreate
   template:
     metadata:
       labels:
@@ -798,31 +798,28 @@ spec:
         app.kubernetes.io/name: recyclarr
     spec:
       containers:
-        - envFrom:
+        - env:
+            - name: RECYCLARR_DATA_DIR
+              value: /data
+          envFrom:
             - secretRef:
                 name: recyclarr-env
-          image: ghcr.io/recyclarr/recyclarr:8.8.1 # TODO: 9.0.0
+          image: ghcr.io/recyclarr/recyclarr:9.0.0
           imagePullPolicy: IfNotPresent
-          # livenessProbe:
-          #   failureThreshold: 3
-          #   httpGet:
-          #     path: /ping
-          #     port: http
-          #   periodSeconds: 10
-          #   successThreshold: 1
-          #   timeoutSeconds: 1
+          livenessProbe:
+            failureThreshold: 3
+            httpGet:
+              path: /livez
+              port: management
+            periodSeconds: 10
+            successThreshold: 1
+            timeoutSeconds: 1
           name: recyclarr
-          # ports:
-          #   - containerPort: 8989
-          #     name: http
-          # readinessProbe:
-          #   failureThreshold: 3
-          #   httpGet:
-          #     path: /ping
-          #     port: http
-          #   periodSeconds: 10
-          #   successThreshold: 1
-          #   timeoutSeconds: 1
+          ports:
+            - containerPort: 7982
+              name: http
+            - containerPort: 7983
+              name: management
           resources: {}
           securityContext:
             allowPrivilegeEscalation: false
@@ -834,14 +831,10 @@ spec:
           volumeMounts:
             - mountPath: /config
               name: config
-            - mountPath: /config/configs
-              name: configs
-            - mountPath: /config/includes
-              name: includes
-            - mountPath: /config/logs
-              name: logs
             - mountPath: /config/state
               name: state
+            - mountPath: /data
+              name: data
             - mountPath: /tmp
               name: temp
       securityContext:
@@ -855,11 +848,7 @@ spec:
           secret:
             secretName: recyclarr-config
         - emptyDir: {}
-          name: configs
-        - emptyDir: {}
-          name: includes
-        - emptyDir: {}
-          name: logs
+          name: data
         - emptyDir: {}
           name: state
         - emptyDir:
