@@ -29,7 +29,7 @@ spec:
           envFrom:
             - secretRef:
                 name: searxng-env
-          image: ghcr.io/searxng/searxng:2026.6.18-bd73cc09e
+          image: ghcr.io/searxng/searxng:2026.11.30-ac80ddb03
           livenessProbe:
             failureThreshold: 3
             httpGet:
