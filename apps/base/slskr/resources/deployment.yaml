@@ -84,7 +84,7 @@ spec:
             - mkdir
             - -p
             - /data/state
-          image: busybox:1.37
+          image: busybox:1.38
           name: mkdir-state
           securityContext:
             allowPrivilegeEscalation: false
