@@ -64,7 +64,7 @@ spec:
                 secretKeyRef:
                   name: uptrace
                   key: dsn
-          image: otel/opentelemetry-collector-k8s:0.154.0
+          image: otel/opentelemetry-collector-k8s:0.166.0
           imagePullPolicy: IfNotPresent
           livenessProbe:
             httpGet:
