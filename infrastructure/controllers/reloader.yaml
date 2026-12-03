@@ -28,7 +28,7 @@ spec:
         kind: HelmRepository
         name: stakater
         namespace: flux-system
-      version: 2.2.14
+      version: 2.2.21
   driftDetection:
     mode: enabled
   install:
