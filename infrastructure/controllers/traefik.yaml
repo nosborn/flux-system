@@ -105,6 +105,10 @@ spec:
     service:
       spec:
         externalTrafficPolicy: Local
+    tlsOptions:
+      default:
+        minVersion: VersionTLS13
+        sniStrict: true
     tracing:
       otlp:
         enabled: true
