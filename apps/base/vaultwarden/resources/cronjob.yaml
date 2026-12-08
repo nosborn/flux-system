@@ -25,7 +25,7 @@ spec:
             - args:
                 - db.sqlite3
                 - PRAGMA wal_checkpoint(TRUNCATE);
-              image: docker.io/alpine/sqlite:3.53.4
+              image: docker.io/alpine/sqlite:3.54.1
               imagePullPolicy: IfNotPresent
               name: checkpoint
               resources: {}
