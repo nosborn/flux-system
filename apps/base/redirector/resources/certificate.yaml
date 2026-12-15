@@ -13,7 +13,7 @@ spec:
     name: ownca
   privateKey:
     algorithm: ECDSA
-    size: 256
+    size: 384
   renewBefore: 8h
   secretName: economist-tls
 ---
@@ -31,7 +31,7 @@ spec:
     name: ownca
   privateKey:
     algorithm: ECDSA
-    size: 256
+    size: 384
   renewBefore: 8h
   secretName: ft-tls
 # ---
@@ -49,7 +49,7 @@ spec:
 #     name: ownca
 #   privateKey:
 #     algorithm: ECDSA
-#     size: 256
+#     size: 384
 #   renewBefore: 8h
 #   secretName: google-tls
 ---
@@ -68,7 +68,7 @@ spec:
     name: ownca
   privateKey:
     algorithm: ECDSA
-    size: 256
+    size: 384
   renewBefore: 8h
   secretName: instagram-tls
 ---
@@ -86,7 +86,7 @@ spec:
     name: ownca
   privateKey:
     algorithm: ECDSA
-    size: 256
+    size: 384
   renewBefore: 8h
   secretName: mandrillapp-tls
 ---
@@ -105,7 +105,7 @@ spec:
     name: ownca
   privateKey:
     algorithm: ECDSA
-    size: 256
+    size: 384
   renewBefore: 8h
   secretName: medium-tls
 ---
@@ -123,7 +123,7 @@ spec:
     name: ownca
   privateKey:
     algorithm: ECDSA
-    size: 256
+    size: 384
   renewBefore: 8h
   secretName: reddit-tls
 ---
@@ -141,7 +141,7 @@ spec:
     name: ownca
   privateKey:
     algorithm: ECDSA
-    size: 256
+    size: 384
   renewBefore: 8h
   secretName: skimresources-tls
 ---
@@ -159,7 +159,7 @@ spec:
     name: ownca
   privateKey:
     algorithm: ECDSA
-    size: 256
+    size: 384
   renewBefore: 8h
   secretName: theguardian-tls
 ---
@@ -179,7 +179,7 @@ spec:
     name: ownca
   privateKey:
     algorithm: ECDSA
-    size: 256
+    size: 384
   renewBefore: 8h
   secretName: tiktok-tls
 ---
@@ -200,7 +200,7 @@ spec:
     name: ownca
   privateKey:
     algorithm: ECDSA
-    size: 256
+    size: 384
   renewBefore: 8h
   secretName: twitter-tls
 ---
@@ -220,6 +220,6 @@ spec:
     name: ownca
   privateKey:
     algorithm: ECDSA
-    size: 256
+    size: 384
   renewBefore: 8h
   secretName: youtube-tls

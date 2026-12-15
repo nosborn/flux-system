@@ -12,7 +12,7 @@ spec:
     name: ownca
   privateKey:
     algorithm: ECDSA
-    size: 256
+    size: 384
   renewBefore: 8h
   secretName: mitmproxy-tls
 ---
@@ -29,6 +29,6 @@ spec:
     name: ownca
   privateKey:
     algorithm: ECDSA
-    size: 256
+    size: 384
   renewBefore: 8h
   secretName: mitmweb-tls

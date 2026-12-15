@@ -13,6 +13,6 @@ spec:
     name: letsencrypt
   privateKey:
     algorithm: ECDSA
-    size: 256
+    size: 384
   renewBefore: 8h
   secretName: webhook-tls
