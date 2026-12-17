@@ -38,7 +38,7 @@ spec:
             - secretRef:
                 name: slskr-secrets
           name: slskr-api
-          image: ghcr.io/snapetech/slskr:v0.2.104
+          image: ghcr.io/snapetech/slskr:v0.2.108
           imagePullPolicy: Always
           livenessProbe:
             failureThreshold: 3
