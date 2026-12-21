@@ -804,7 +804,7 @@ spec:
           envFrom:
             - secretRef:
                 name: recyclarr-env
-          image: ghcr.io/recyclarr/recyclarr:9.1.0
+          image: ghcr.io/recyclarr/recyclarr:9.2.0
           imagePullPolicy: IfNotPresent
           livenessProbe:
             failureThreshold: 3
