@@ -1,0 +1,74 @@
+---
+apiVersion: batch/v1
+kind: CronJob
+metadata:
+  labels:
+    app.kubernetes.io/component: recyclarr
+    app.kubernetes.io/instance: media-server
+    app.kubernetes.io/name: recyclarr
+  name: recyclarr
+  namespace: media
+spec:
+  concurrencyPolicy: Forbid
+  failedJobsHistoryLimit: 1
+  jobTemplate:
+    spec:
+      template:
+        metadata:
+          labels:
+            app.kubernetes.io/component: recyclarr
+            app.kubernetes.io/instance: media-server
+            app.kubernetes.io/name: recyclarr
+        spec:
+          activeDeadlineSeconds: 1800
+          containers:
+            - args:
+                - recyclarr
+                - sync
+              env:
+                - name: RECYCLARR_DATA_DIR
+                  value: /data
+              envFrom:
+                - secretRef:
+                    name: recyclarr-env
+              image: ghcr.io/recyclarr/recyclarr:9.2.0
+              imagePullPolicy: IfNotPresent
+              name: recyclarr
+              resources: {}
+              securityContext:
+                allowPrivilegeEscalation: false
+                capabilities:
+                  drop:
+                    - ALL
+                readOnlyRootFilesystem: true
+                runAsNonRoot: true
+              volumeMounts:
+                - mountPath: /config
+                  name: config
+                - mountPath: /config/state
+                  name: state
+                - mountPath: /data
+                  name: data
+                - mountPath: /tmp
+                  name: temp
+          restartPolicy: Never
+          securityContext:
+            runAsGroup: 1000
+            runAsUser: 1000
+            seccompProfile:
+              type: RuntimeDefault
+          volumes:
+            - name: config
+              secret:
+                secretName: recyclarr-config
+            - emptyDir: {}
+              name: data
+            - emptyDir: {}
+              name: state
+            - emptyDir:
+                medium: Memory
+              name: temp
+      ttlSecondsAfterFinished: 21600
+  schedule: "@daily"
+  successfulJobsHistoryLimit: 3
+  timeZone: Europe/London
