@@ -112,6 +112,24 @@ spec:
 apiVersion: cert-manager.io/v1
 kind: Certificate
 metadata:
+  name: nytimes
+  namespace: redirector
+spec:
+  dnsNames:
+    - www.nytimes.com
+  duration: 168h
+  issuerRef:
+    kind: ClusterIssuer
+    name: ownca
+  privateKey:
+    algorithm: ECDSA
+    size: 384
+  renewBefore: 8h
+  secretName: nytimes-tls
+---
+apiVersion: cert-manager.io/v1
+kind: Certificate
+metadata:
   name: reddit
   namespace: redirector
 spec:

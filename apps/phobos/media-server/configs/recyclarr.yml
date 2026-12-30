@@ -1,8 +1,8 @@
 #ENC[AES256_GCM,data:jXgjVqMyfQixNL4P2kRJSN1chy1xg6KQe4B25eke7O0vmA==,iv:CO9SvE9mlUX6XC9N/zQIUIk9qHfgo7CVjdSksy7t0b8=,tag:sB02ChP2klMuXgqVj0fZqA==,type:comment]
 radarr:
   hd-bluray-web:
-    base_url: ENC[AES256_GCM,data:i53zA5X74L5oMlEUSA==,iv:wewtau5uu95LXVcEfmhvhPU8o+gCsxwFLnNhmXRtWyQ=,tag:1GyPiImRCFjiALb/0fPD/A==,type:str]
-    api_key: ENC[AES256_GCM,data:JzMXtWDQnFd2hCaVvIU=,iv:x22tkPb4ZeeCuV9bwNlR3jcvBMYu3tJ8O1RRWPpVT7Y=,tag:Yf967TT6AriXjlV2Hm4fEA==,type:str]
+    base_url: ENC[AES256_GCM,data:hOPtE6+Niammb5jqX5xSl4zUH8vSFtjwitn/Jw==,iv:4boA+J+BVUCC2v5ajbzKt5C5YhaYcj9VJvd9ZqQNFIU=,tag:3sRNmSkz8iQ4PZpkirml4w==,type:str]
+    api_key: ENC[AES256_GCM,data:0pv9OQWWfhv15ANUcWufK1nP2IGA4SkZrjD7CNUUpPo=,iv:17NWkDcvuzCylByUFQg6Jf/P4gmdxO8SqC/LgcTfCdg=,tag:8vblIh7uNHHQUbB1o7oRxA==,type:str]
     delete_old_custom_formats: ENC[AES256_GCM,data:5wiZZw==,iv:z9RrQyaQxOo8jrKAtvMrCR5H9Yqv9zBkduaw4GvNpPU=,tag:jtILHAfKQbHdh3ySi/n7lg==,type:bool]
     quality_definition:
       type: ENC[AES256_GCM,data:a2PUEBo=,iv:x8G79N1iZ7mya2WnFw9BlKlXhuguzxMwvzYeFyA6fnc=,tag:Jw9oTPstNgJaQmpkz9cUHg==,type:str]
@@ -67,8 +67,8 @@ radarr:
       #ENC[AES256_GCM,data:JIa28WOzcZOpeatsklh1csALrpLdBwkckGYY4itrI1SH8P8PQ5u1m9l6jg7OP/Jd9lZZuPwcOEAUZBHJBz05X5JqqQ==,iv:QeQCj7ATuXfvIl2rh2YXI1jy5rssZ2r2+VPCwkkh29g=,tag:T+frpLP0Qg01P3eKWSrcpQ==,type:comment]
 sonarr:
   web-1080p:
-    base_url: ENC[AES256_GCM,data:+0Lq1jXur/9OeAdqtA==,iv:YgDF5C1CQRE32YBgdsebeTdhsHKX/nKGSE/TfEA9+Es=,tag:2VqgeAHK3fb6Hh0gcexzDw==,type:str]
-    api_key: ENC[AES256_GCM,data:ywRNgLS8C4YJUdDzDKQ=,iv:DLo4Bt/ygUsYyVy9V18ncTx1Vm2gmwoan98YCsLm0kE=,tag:UI0bTzxULqphwaLT2UT5Ew==,type:str]
+    base_url: ENC[AES256_GCM,data:4XUjlJDQMIWHXSA4S2Zp24VTrGojMmAY/bffBw==,iv:pntmtPICFGdn1D9VFuOlGKPnswyNIM29AVpWF0qBMm8=,tag:ZXsS5loAzAQQ2G00kNdDLQ==,type:str]
+    api_key: ENC[AES256_GCM,data:oPDhzYXu5++AfZonk4tnUGr/+zapTQps/F2G7jujqmI=,iv:vr61vZPX10SwA8zPFNX0s3LgQvK0q0Nhbq0mDtFUgHM=,tag:4NiYvx/5HimtSc35ePDiTg==,type:str]
     delete_old_custom_formats: ENC[AES256_GCM,data:ZEylnA==,iv:xH0AxrN5ENPPAhARADt6SprQx4n0pAF/6nJdioOCjvU=,tag:GuP/8gNGhMxFcM0xaOQvdQ==,type:bool]
     quality_definition:
       type: ENC[AES256_GCM,data:iNRze5Qs,iv:ZWIXsb5LoL3CI0RF+GNZoQeCkwN7YcN5YT783bQIEjw=,tag:j30420lIhfWRA/mYptFo8g==,type:str]
@@ -133,7 +133,7 @@ sops:
         ZWVaCzh99nj6DDoGhcxEQsD+/iFxmd5+OEIWCUcLxF6srvPaKgWXEA==
         -----END AGE ENCRYPTED FILE-----
       recipient: age1cfvwwcvy3qj55kswlwymnvpwuwjymrp7xnjeycxma6qtdzv979qqd3kwue
-  lastmodified: "2026-08-21T07:56:14Z"
-  mac: ENC[AES256_GCM,data:B34QNArqlB9hR0USn7n2xiNcxUqdWZtuqqxPnRmoCrOfxYefdxcnKkTtlw5+LfLNSZhYowtS0SnrjiSvr3mH4RjqYUfq2H7pv1YNZUW2icQWjjysq0dtaw1u+9TVCi4PeuV9MJDaGuXKEryfIdfmaGTYA4sU4ANz77ynHMz91v4=,iv:Oozxstwa36o6+hGofhWBvF4Z4VK0zdPfrCG/miO/TlY=,tag:u3T1HIr/mF52hBCJqHW+UQ==,type:str]
+  lastmodified: "2026-12-31T17:02:04Z"
+  mac: ENC[AES256_GCM,data:TQYd3Lds8srpBz4BvlAtABekBBeRwqigz0xorsWKE71lyUNFHYkXIJEZZAeIRXDsf9/inOeg8J0zH7441AQrYdj9B70nZ59F/B9+eHcxzdR6cjwwgHKOVJVI3IziNDelGR731t/ICy0K2mA5xZ5B7OKi2BmphGnIGIKc4lqzfLU=,iv:7Ho+3yo5rYHxqe7Z0dqQm3Xk1puZ7t7SfDnM0SBppsU=,tag:52T7TmE4GVcE6qSXsOfEUQ==,type:str]
   unencrypted_suffix: _unencrypted
   version: 3.13.3

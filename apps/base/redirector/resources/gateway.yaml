@@ -13,11 +13,13 @@ spec:
       tls:
         mode: Terminate
         certificateRefs:
+          - name: economist-tls
           - name: ft-tls
           # - name: google-tls
           - name: instagram-tls
           - name: mandrillapp-tls
           - name: medium-tls
+          - name: nytimes-tls
           - name: reddit-tls
           - name: skimresources-tls
           - name: theguardian-tls
